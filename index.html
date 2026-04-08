@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sumit Agrawal — Senior Data Engineer with 8+ years of experience in Azure, Databricks, PySpark, Kafka. Building enterprise-scale data platforms.">
+    <meta name="keywords" content="Sumit Agrawal, Senior Data Engineer, Azure, Databricks, PySpark, Kafka, Portfolio, Data Engineering">
+    <meta name="author" content="Sumit Agrawal">
+    <meta property="og:title" content="Sumit Agrawal — Senior Data Engineer">
+    <meta property="og:description" content="Senior Data Engineer with 8+ years architecting enterprise-scale data platforms across Sports, Insurance, and FMCG industries.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sumit-agrawal.github.io">
+    <title>Sumit Agrawal — Senior Data Engineer | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="canonical" href="https://sumit-agrawal.github.io">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>SA<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <a href="assets/Sumit_Agrawal_Resume.pdf" class="btn btn-nav-resume" download>
+                    <i class="fas fa-download"></i> Resume
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-up">
+                    <span class="badge-dot"></span>
+                    Available for opportunities
+                </div>
+                <h1 class="hero-title reveal-up" style="--delay: 0.1s">
+                    Hi, I'm <span class="gradient-text">Sumit Agrawal</span>
+                </h1>
+                <div class="hero-subtitle-wrapper reveal-up" style="--delay: 0.2s">
+                    <span class="hero-subtitle-prefix">I'm a</span>
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description reveal-up" style="--delay: 0.3s">
+                    Senior Data Engineer with <strong>8+ years</strong> architecting enterprise-scale data platforms, 
+                    processing <strong>15TB+ daily data</strong> with <strong>30-50% performance improvements</strong> 
+                    across Sports, Insurance, and FMCG industries.
+                </p>
+                <div class="hero-cta reveal-up" style="--delay: 0.4s">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Let's Connect</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#experience" class="btn btn-secondary">
+                        <span>View My Work</span>
+                        <i class="fas fa-briefcase"></i>
+                    </a>
+                </div>
+                <div class="hero-stats reveal-up" style="--delay: 0.5s">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="8">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-plus">TB+</span>
+                        <span class="stat-label">Daily Data Processed</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="99">0</span><span class="stat-plus">.9%</span>
+                        <span class="stat-label">Pipeline Reliability</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal-up" style="--delay: 0.3s">
+                <div class="hero-image-container">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-ring"></div>
+                    <img src="assets/profile.png" alt="Sumit Agrawal — Senior Data Engineer" class="hero-image" loading="eager">
+                </div>
+                <div class="hero-floating-cards">
+                    <div class="floating-card card-1">
+                        <i class="fab fa-microsoft"></i>
+                        <span>Azure Expert</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-database"></i>
+                        <span>Databricks</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-certificate"></i>
+                        <span>Certified DE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title reveal-up">Turning Raw Data Into<br><span class="gradient-text">Strategic Assets</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p>
+                        I'm a results-driven <strong>Senior Data Engineer</strong> with over <strong>8 years</strong> of experience 
+                        architecting and optimizing enterprise-scale data platforms. I specialize in building production-grade 
+                        ETL/ELT pipelines using the <strong>Azure ecosystem</strong> — including Databricks, ADF, ADLS, and Synapse — 
+                        along with <strong>PySpark</strong>, <strong>Delta Lake</strong>, and real-time streaming with <strong>Apache Kafka</strong>.
+                    </p>
+                    <p>
+                        My work spans across <strong>Sports, Insurance, and FMCG</strong> industries, where I've consistently delivered 
+                        <strong>30-50% performance improvements</strong> and <strong>sub-second query latencies</strong>. I've led 
+                        cross-functional teams through <strong>3+ successful production deployments</strong> with <strong>99.9% pipeline reliability</strong>.
+                    </p>
+                    <p>
+                        I'm passionate about <strong>Medallion architecture</strong>, real-time data processing, 
+                        <strong>Great Expectations-based data quality frameworks</strong>, and mentoring engineers to reach their full potential.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-cloud"></i></div>
+                            <div>
+                                <strong>Cloud-Native</strong>
+                                <span>Azure, Snowflake, Databricks</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-bolt"></i></div>
+                            <div>
+                                <strong>Real-Time Processing</strong>
+                                <span>Kafka, Spark Streaming, Flink</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-shield-halved"></i></div>
+                            <div>
+                                <strong>Data Quality</strong>
+                                <span>Great Expectations, 1200+ Rules</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon"><i class="fas fa-users"></i></div>
+                            <div>
+                                <strong>Team Leadership</strong>
+                                <span>Led teams of 5-6 engineers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-cards reveal-right">
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="info-card-text">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Pune, India</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="info-card-text">
+                            <span class="info-label">Current Role</span>
+                            <span class="info-value">Data Engineer @ Equal Experts</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="info-card-text">
+                            <span class="info-label">Certification</span>
+                            <span class="info-value">Databricks Certified DE Associate</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-industry"></i></div>
+                        <div class="info-card-text">
+                            <span class="info-label">Industries</span>
+                            <span class="info-value">Sports, Insurance, FMCG</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fas fa-phone"></i></div>
+                        <div class="info-card-text">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">+91 7000025358</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-code"></i> Technical Skills</span>
+                <h2 class="section-title reveal-up">My Technology<br><span class="gradient-text">Arsenal</span></h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Cloud Data Platforms -->
+                <div class="skill-category reveal-up" style="--delay: 0.1s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-cloud"></i></div>
+                        <h3>Cloud Data Platforms</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="expert">Azure Data Factory</span>
+                        <span class="skill-tag" data-level="expert">Azure Databricks</span>
+                        <span class="skill-tag" data-level="expert">ADLS Gen2</span>
+                        <span class="skill-tag" data-level="expert">Azure Synapse</span>
+                        <span class="skill-tag" data-level="advanced">Microsoft Fabric</span>
+                        <span class="skill-tag" data-level="expert">Snowflake</span>
+                        <span class="skill-tag" data-level="advanced">Azure Event Hubs</span>
+                    </div>
+                </div>
+
+                <!-- Big Data & Processing -->
+                <div class="skill-category reveal-up" style="--delay: 0.15s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-database"></i></div>
+                        <h3>Big Data & Processing</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="expert">Apache Spark</span>
+                        <span class="skill-tag" data-level="expert">PySpark</span>
+                        <span class="skill-tag" data-level="expert">Spark SQL</span>
+                        <span class="skill-tag" data-level="advanced">Hive</span>
+                        <span class="skill-tag" data-level="expert">Delta Lake</span>
+                        <span class="skill-tag" data-level="expert">Medallion Architecture</span>
+                        <span class="skill-tag" data-level="expert">Apache Kafka</span>
+                        <span class="skill-tag" data-level="advanced">Kafka Connect</span>
+                        <span class="skill-tag" data-level="advanced">Spark Structured Streaming</span>
+                        <span class="skill-tag" data-level="intermediate">Apache Flink</span>
+                    </div>
+                </div>
+
+                <!-- Data Engineering -->
+                <div class="skill-category reveal-up" style="--delay: 0.2s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-cogs"></i></div>
+                        <h3>Data Engineering</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="expert">ETL/ELT Pipelines</span>
+                        <span class="skill-tag" data-level="expert">Data Modeling</span>
+                        <span class="skill-tag" data-level="expert">Star/Snowflake Schema</span>
+                        <span class="skill-tag" data-level="expert">Great Expectations</span>
+                        <span class="skill-tag" data-level="advanced">Metadata Management</span>
+                        <span class="skill-tag" data-level="advanced">dbt</span>
+                        <span class="skill-tag" data-level="advanced">Schema Registry</span>
+                    </div>
+                </div>
+
+                <!-- Programming & Database -->
+                <div class="skill-category reveal-up" style="--delay: 0.25s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-terminal"></i></div>
+                        <h3>Programming & Database</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="expert">Python</span>
+                        <span class="skill-tag" data-level="expert">SQL</span>
+                        <span class="skill-tag" data-level="advanced">PL/SQL</span>
+                        <span class="skill-tag" data-level="advanced">T-SQL</span>
+                        <span class="skill-tag" data-level="expert">PostgreSQL</span>
+                        <span class="skill-tag" data-level="expert">SQL Server</span>
+                        <span class="skill-tag" data-level="intermediate">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- Orchestration & Automation -->
+                <div class="skill-category reveal-up" style="--delay: 0.3s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>Orchestration & Automation</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="expert">Apache Airflow</span>
+                        <span class="skill-tag" data-level="expert">Azure Data Factory</span>
+                        <span class="skill-tag" data-level="advanced">Event-Driven Pipelines</span>
+                        <span class="skill-tag" data-level="advanced">Cron Scheduling</span>
+                    </div>
+                </div>
+
+                <!-- DevOps & Infrastructure -->
+                <div class="skill-category reveal-up" style="--delay: 0.35s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fab fa-docker"></i></div>
+                        <h3>DevOps & Infrastructure</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="advanced">Azure DevOps</span>
+                        <span class="skill-tag" data-level="expert">Git</span>
+                        <span class="skill-tag" data-level="advanced">CI/CD Pipelines</span>
+                        <span class="skill-tag" data-level="advanced">Terraform</span>
+                        <span class="skill-tag" data-level="advanced">Docker</span>
+                        <span class="skill-tag" data-level="intermediate">Kubernetes</span>
+                    </div>
+                </div>
+
+                <!-- Data Security -->
+                <div class="skill-category reveal-up" style="--delay: 0.4s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Data Security</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="advanced">Field-Level Encryption</span>
+                        <span class="skill-tag" data-level="advanced">HashiCorp Vault</span>
+                        <span class="skill-tag" data-level="advanced">PII Data Protection</span>
+                        <span class="skill-tag" data-level="advanced">RBAC</span>
+                        <span class="skill-tag" data-level="advanced">Column-Level Masking</span>
+                    </div>
+                </div>
+
+                <!-- Analytics & BI -->
+                <div class="skill-category reveal-up" style="--delay: 0.45s">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon"><i class="fas fa-chart-bar"></i></div>
+                        <h3>Analytics & BI</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="advanced">Power BI</span>
+                        <span class="skill-tag" data-level="advanced">Adobe Analytics</span>
+                        <span class="skill-tag" data-level="expert">Pandas</span>
+                        <span class="skill-tag" data-level="advanced">KPI Dashboards</span>
+                        <span class="skill-tag" data-level="advanced">Real-Time Dashboards</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-briefcase"></i> Career Journey</span>
+                <h2 class="section-title reveal-up">Professional<br><span class="gradient-text">Experience</span></h2>
+            </div>
+            <div class="timeline">
+                <!-- Equal Experts -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot current"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Data Engineer</h3>
+                                <span class="timeline-company">Equal Experts</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> Mar 2026 — Present</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Snowflake</span>
+                            <span class="badge">dbt</span>
+                            <span class="badge">CI/CD</span>
+                            <span class="badge">Team Lead</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Partnered with cross-functional stakeholders and business leaders to translate complex business objectives into scalable data strategies. Led and mentored a high-performing team of <strong>5 data engineers</strong></li>
+                            <li>Architected modern ELT data stack leveraging <strong>Snowflake</strong> and <strong>dbt</strong>, migrating legacy data workflows to cloud-native architecture. Reduced data model deployment time by <strong>45%</strong></li>
+                            <li>Optimized cloud infrastructure costs by identifying query bottlenecks in Snowflake and tuning Databricks cluster configurations, achieving a <strong>25% reduction</strong> in monthly compute expenses</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- EPAM Systems -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Senior Software Engineer</h3>
+                                <span class="timeline-company">EPAM Systems</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> Dec 2023 — Mar 2026</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Azure Databricks</span>
+                            <span class="badge">Delta Lake</span>
+                            <span class="badge">Kafka</span>
+                            <span class="badge">Airflow</span>
+                            <span class="badge">Great Expectations</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Architected event-driven <strong>Medallion Architecture</strong> processing <strong>50M+ daily financial records</strong>, reducing latency from <strong>4 hours to 28 minutes</strong> with <strong>1,850 records/second</strong> throughput</li>
+                            <li>Engineered <strong>metadata-driven ETL framework</strong> reducing pipeline development time by <strong>60%</strong>. Framework adopted by <strong>3 other teams</strong> across <strong>25+ data sources</strong></li>
+                            <li>Built data quality framework with <strong>1,200+ automated validation rules</strong>, reducing data incidents from <strong>12/month to 2/month</strong></li>
+                            <li>Led technical team of <strong>6 engineers</strong> across <strong>3 major production deployments</strong>. Mentored <strong>2 junior engineers</strong>—both promoted within 8 months</li>
+                            <li>Delivered predictive analytics model reducing customer churn by <strong>18%</strong> (<strong>$2.1M annual revenue impact</strong>)</li>
+                            <li>Optimized multi-terabyte ETL pipelines achieving <strong>40% runtime reduction</strong>, saving <strong>$12,400 annually</strong> in Databricks DBU costs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Synechron -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Senior Associate</h3>
+                                <span class="timeline-company">Synechron Technologies</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> May 2023 — Dec 2023</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Databricks</span>
+                            <span class="badge">Kafka Connect</span>
+                            <span class="badge">Apache Atlas</span>
+                            <span class="badge">HashiCorp Vault</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Led team of <strong>6 engineers</strong> to migrate <strong>200M+ records (8TB)</strong> from on-premise SQL Server to cloud with <strong>zero downtime</strong>, completed <strong>2 weeks ahead of schedule</strong></li>
+                            <li>Engineered <strong>20+ intelligent ADF pipelines</strong> with event-driven triggers, achieving <strong>99.7% pipeline success rate</strong></li>
+                            <li>Implemented enterprise-grade security protecting <strong>10M+ PII records</strong> with <strong>100% GDPR/CCPA compliance</strong></li>
+                            <li>Built metadata management system reducing configuration errors by <strong>80%</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Clairvoyant -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Data Engineer II</h3>
+                                <span class="timeline-company">Clairvoyant</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> Sep 2021 — May 2023</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Pune, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Azure Data Factory</span>
+                            <span class="badge">Spark Streaming</span>
+                            <span class="badge">Snowflake</span>
+                            <span class="badge">Airflow</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Architected <strong>30+ production ETL pipelines</strong> processing <strong>10TB+ monthly</strong>, achieving <strong>30% runtime reduction</strong> and saving <strong>$25,000 annually</strong></li>
+                            <li>Designed <strong>Kafka-based streaming pipeline</strong> processing <strong>15TB+ monthly events</strong> with <strong>~2 minute end-to-end latency</strong> for Fortune 500 retail clients</li>
+                            <li>Led design of customer analytics platform for <strong>$2B+ revenue organization</strong>, creating <strong>20+ dimensional models</strong></li>
+                            <li>Optimized PySpark processing from <strong>6 hours to 2.5 hours</strong>, handling <strong>500M+ events</strong> at <strong>4,200 records/second</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Dreamz Infotech -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Software Engineer</h3>
+                                <span class="timeline-company">Dreamz Infotech</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> Aug 2020 — Sep 2021</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Surat, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Azure Data Factory</span>
+                            <span class="badge">Python</span>
+                            <span class="badge">SQL</span>
+                            <span class="badge">pytest</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed <strong>15+ scalable ETL pipelines</strong> processing <strong>500K+ daily records</strong> with <strong>99.5% success rate</strong></li>
+                            <li>Optimized <strong>50+ complex SQL queries</strong> achieving <strong>35% average performance improvement</strong>, reduced server CPU from <strong>78% to 47%</strong></li>
+                            <li>Automated testing framework with <strong>100+ reusable test scripts</strong>, increasing coverage from <strong>60% to 90%</strong>, saving <strong>240 hours/month</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Emotech -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-marker">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div class="timeline-title-group">
+                                <h3>Java Developer</h3>
+                                <span class="timeline-company">Emotech Software Solutions</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> Jul 2018 — Aug 2020</span>
+                                <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Gwalior, India</span>
+                            </div>
+                        </div>
+                        <div class="timeline-badges">
+                            <span class="badge">Spring REST</span>
+                            <span class="badge">Hibernate</span>
+                            <span class="badge">PL/SQL</span>
+                            <span class="badge">Agile</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Deployed <strong>12+ RESTful APIs</strong> serving <strong>5,000+ daily requests</strong> with <strong>99.7% uptime</strong> and <strong>~200ms response time</strong></li>
+                            <li>Engineered <strong>25+ optimized PL/SQL stored procedures</strong> for <strong>50M+ records</strong>, accelerating backend processing by <strong>40%</strong></li>
+                            <li>Contributed across <strong>6 sprint cycles</strong>, <strong>3 successful UAT phases</strong>, and <strong>20+ code reviews</strong></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-rocket"></i> Key Projects</span>
+                <h2 class="section-title reveal-up">Featured<br><span class="gradient-text">Achievements</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal-up" style="--delay: 0.1s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-stream"></i></div>
+                    <h3>Real-Time Financial Data Pipeline</h3>
+                    <p>Event-driven Medallion Architecture processing 50M+ daily financial records using Azure Databricks, Delta Lake, and Kafka Connect.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">28 min</span>
+                            <span class="metric-label">Latency (from 4hrs)</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">99.8%</span>
+                            <span class="metric-label">Data Accuracy</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">1,850</span>
+                            <span class="metric-label">Records/sec</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Databricks</span><span>Delta Lake</span><span>Kafka</span><span>Great Expectations</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.2s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Cloud Migration (8TB)</h3>
+                    <p>Led migration of 200M+ records from on-premise SQL Server to cloud using Databricks Medallion architecture with CDC-based incremental sync.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">0</span>
+                            <span class="metric-label">Downtime</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">100%</span>
+                            <span class="metric-label">Data Integrity</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">$25K</span>
+                            <span class="metric-label">Annual Savings</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Databricks</span><span>Kafka Connect</span><span>SQL Server</span><span>CDC</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.3s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Clickstream Analytics Platform</h3>
+                    <p>Kafka-based streaming pipeline using Spark Structured Streaming for Adobe Analytics clickstream data for Fortune 500 retail clients.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">15 TB+</span>
+                            <span class="metric-label">Monthly Events</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">~2 min</span>
+                            <span class="metric-label">E2E Latency</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">50+</span>
+                            <span class="metric-label">Datasets</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Kafka</span><span>Spark Streaming</span><span>Adobe Analytics</span><span>ADLS</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.4s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-check-double"></i></div>
+                    <h3>Enterprise Data Quality Framework</h3>
+                    <p>Comprehensive Great Expectations-based quality framework with 1,200+ automated validation rules covering null checks, referential integrity, and anomaly detection.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">1,200+</span>
+                            <span class="metric-label">Validation Rules</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">83%</span>
+                            <span class="metric-label">Incident Reduction</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">200+</span>
+                            <span class="metric-label">QA Hrs Saved/Mo</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Great Expectations</span><span>Python</span><span>Airflow</span><span>Databricks</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.5s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-lock"></i></div>
+                    <h3>Enterprise Security & Compliance</h3>
+                    <p>Enterprise-grade security framework with field-level encryption using HashiCorp Vault, column-level masking, and dynamic data anonymization.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">10M+</span>
+                            <span class="metric-label">PII Records</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">100%</span>
+                            <span class="metric-label">GDPR Compliance</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">45</span>
+                            <span class="metric-label">Tables Secured</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>HashiCorp Vault</span><span>RBAC</span><span>PII Masking</span><span>GDPR</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up" style="--delay: 0.6s">
+                    <div class="project-card-glow"></div>
+                    <div class="project-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Predictive Churn Analytics</h3>
+                    <p>Cross-functional collaboration integrating Postgres, Snowflake, and Synapse data sources via unified data contracts for predictive analytics.</p>
+                    <div class="project-metrics">
+                        <div class="metric">
+                            <span class="metric-value">18%</span>
+                            <span class="metric-label">Churn Reduction</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">$2.1M</span>
+                            <span class="metric-label">Annual Impact</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">$500M+</span>
+                            <span class="metric-label">Portfolio Tracked</span>
+                        </div>
+                    </div>
+                    <div class="project-tech">
+                        <span>Snowflake</span><span>Synapse</span><span>Power BI</span><span>Data Contracts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-graduation-cap"></i> Education</span>
+                <h2 class="section-title reveal-up">Academic<br><span class="gradient-text">Background</span></h2>
+            </div>
+            <div class="education-grid">
+                <div class="education-card reveal-up" style="--delay: 0.1s">
+                    <div class="education-card-accent"></div>
+                    <div class="education-icon"><i class="fas fa-university"></i></div>
+                    <div class="education-content">
+                        <h3>Master of Computer Applications (MCA)</h3>
+                        <span class="education-school">Madhav Institute of Technology and Science</span>
+                        <span class="education-location"><i class="fas fa-map-marker-alt"></i> Gwalior, MP</span>
+                        <span class="education-date"><i class="far fa-calendar-alt"></i> July 2015 — June 2018</span>
+                    </div>
+                </div>
+                <div class="education-card reveal-up" style="--delay: 0.2s">
+                    <div class="education-card-accent"></div>
+                    <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="education-content">
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+                        <span class="education-school">GICTS College</span>
+                        <span class="education-location"><i class="fas fa-map-marker-alt"></i> Gwalior, MP</span>
+                        <span class="education-date"><i class="far fa-calendar-alt"></i> April 2011 — Mar 2014</span>
+                    </div>
+                </div>
+                <div class="education-card certification-card reveal-up" style="--delay: 0.3s">
+                    <div class="education-card-accent cert"></div>
+                    <div class="education-icon cert-icon"><i class="fas fa-certificate"></i></div>
+                    <div class="education-content">
+                        <h3>Databricks Certified Data Engineer Associate</h3>
+                        <span class="education-school">Databricks</span>
+                        <span class="education-date"><i class="far fa-calendar-alt"></i> Valid: 2024 — 2026</span>
+                        <a href="#" class="cert-link"><i class="fas fa-external-link-alt"></i> View Credentials</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag reveal-up"><i class="fas fa-envelope"></i> Get in Touch</span>
+                <h2 class="section-title reveal-up">Let's Build Something<br><span class="gradient-text">Amazing Together</span></h2>
+                <p class="section-description reveal-up">
+                    I'm always open to discussing data engineering challenges, new opportunities, or just connecting with fellow tech enthusiasts.
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="mailto:sumit.agrawal93@gmail.com" class="contact-card reveal-up" style="--delay: 0.1s">
+                        <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-card-info">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">sumit.agrawal93@gmail.com</span>
+                        </div>
+                        <i class="fas fa-arrow-right contact-card-arrow"></i>
+                    </a>
+                    <a href="tel:+917000025358" class="contact-card reveal-up" style="--delay: 0.15s">
+                        <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-card-info">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">+91 7000025358</span>
+                        </div>
+                        <i class="fas fa-arrow-right contact-card-arrow"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/sumit-agrawal" target="_blank" rel="noopener noreferrer" class="contact-card reveal-up" style="--delay: 0.2s">
+                        <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                        <div class="contact-card-info">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">linkedin.com/in/sumit-agrawal</span>
+                        </div>
+                        <i class="fas fa-arrow-right contact-card-arrow"></i>
+                    </a>
+                    <a href="https://github.com/sumit-agrawal" target="_blank" rel="noopener noreferrer" class="contact-card reveal-up" style="--delay: 0.25s">
+                        <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                        <div class="contact-card-info">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">github.com/sumit-agrawal</span>
+                        </div>
+                        <i class="fas fa-arrow-right contact-card-arrow"></i>
+                    </a>
+                </div>
+                <div class="contact-cta reveal-up" style="--delay: 0.3s">
+                    <div class="cta-card">
+                        <div class="cta-glow"></div>
+                        <h3>Ready to get started?</h3>
+                        <p>Download my resume or reach out directly — I'd love to hear from you.</p>
+                        <a href="assets/Sumit_Agrawal_Resume.pdf" class="btn btn-primary btn-large" download>
+                            <i class="fas fa-download"></i>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>SA<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Designed & Built by Sumit Agrawal</p>
+                <div class="footer-socials">
+                    <a href="mailto:sumit.agrawal93@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/sumit-agrawal" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/sumit-agrawal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2026 Sumit Agrawal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/particles.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
